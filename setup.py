@@ -8,7 +8,7 @@ setup(
     long_description=Path("README.md").read_text(encoding="utf-8"),
     long_description_content_type="text/markdown",
     author="Security Research Team",
-    url="https://github.com/research/mmm",
+    url="https://github.com/geeknik/mmm",
     packages=find_packages(),
     install_requires=[
         "click>=8.1.0",
